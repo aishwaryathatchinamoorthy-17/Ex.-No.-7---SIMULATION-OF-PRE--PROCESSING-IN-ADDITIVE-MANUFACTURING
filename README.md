@@ -39,9 +39,10 @@
 ### ●	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the process to be selected.
 
 ## OUTPUT:
-![123_1](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ec8dafd7-cb7c-4a5b-936c-41e86a32a9da)
-![123_2](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/c071a941-e5b4-4b31-af63-5f9fe08cd0fb)
-![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
+<img width="1886" height="801" alt="Screenshot 2026-12-08 221800" src="https://github.com/user-attachments/assets/ef3c18b7-7c68-42e6-a569-7c1b73fa3a18" />
+<img width="1860" height="774" alt="Screenshot 2026-12-08 221716" src="https://github.com/user-attachments/assets/b37e0a26-8646-467e-a960-f731d65c1b5b" />
+<img width="1855" height="748" alt="Screenshot 2026-12-08 221650" src="https://github.com/user-attachments/assets/d5079010-4de8-4ccb-9c79-57108d177150" />
+
 
 ## Output:
 
