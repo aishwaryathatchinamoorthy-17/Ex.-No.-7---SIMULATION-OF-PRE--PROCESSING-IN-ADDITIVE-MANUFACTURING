@@ -39,9 +39,13 @@
 ### ●	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the process to be selected.
 
 ## OUTPUT:
-<img width="1886" height="801" alt="Screenshot 2026-12-08 221800" src="https://github.com/user-attachments/assets/ef3c18b7-7c68-42e6-a569-7c1b73fa3a18" />
-<img width="1860" height="774" alt="Screenshot 2026-12-08 221716" src="https://github.com/user-attachments/assets/b37e0a26-8646-467e-a960-f731d65c1b5b" />
-<img width="1855" height="748" alt="Screenshot 2026-12-08 221650" src="https://github.com/user-attachments/assets/d5079010-4de8-4ccb-9c79-57108d177150" />
+<img width="1077" height="720" alt="Screenshot 2026-12-08 222645" src="https://github.com/user-attachments/assets/8c047778-e082-4820-add7-c5d09af29218" />
+<img width="1119" height="692" alt="Screenshot 2026-12-08 222654" src="https://github.com/user-attachments/assets/69dfbc0b-0f3c-4eeb-84dd-7cb8e334fb9e" />
+<img width="1065" height="696" alt="Screenshot 2026-12-08 222703" src="https://github.com/user-attachments/assets/a6738c64-8cf8-4c20-ba36-d477093f273a" />
+<img width="1082" height="807" alt="Screenshot 2026-12-08 222716" src="https://github.com/user-attachments/assets/1f8b074a-e135-45dc-94d9-496ac3630d72" />
+<img width="1094" height="601" alt="Screenshot 2026-12-08 222727" src="https://github.com/user-attachments/assets/751722a0-c8e7-46ad-8808-9b84084addf2" />
+<img width="1102" height="672" alt="Screenshot 2026-12-08 222740" src="https://github.com/user-attachments/assets/f8a87d03-c073-4a49-b1c1-b42de4f56084" />
+
 
 
 
